@@ -7,6 +7,6 @@ Started January 26th 2017
 Currently working on: Basic Ext4 filesystem handler.
 
 Useful links:
-[OSDev Wiki](http://wiki.osdev.org)
-[Ext4 Wiki](https://ext4.wiki.kernel.org)
+- [OSDev Wiki](http://wiki.osdev.org)
+- [Ext4 Wiki](https://ext4.wiki.kernel.org)
 
