@@ -6,6 +6,8 @@ Started January 26th 2017
 
 Currently working on: Basic Ext4 filesystem handler.
 
+For in-depth details on this project and step by step details on what I am developing please go to: [My Blog](http://bensosdevelopment.blogspot.com)
+
 Useful links:
 - [OSDev Wiki](http://wiki.osdev.org)
 - [Ext4 Wiki](https://ext4.wiki.kernel.org)
